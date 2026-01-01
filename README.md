@@ -31,7 +31,7 @@
 **1. Clone the Repository**
 ```bash
 git clone <repository-url>
-cd solution
+cd Pooja_Kambale_Backend_Intern_Case_Study
 ```
 
 **2. Start PostgreSQL Database**
